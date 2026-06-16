@@ -1,0 +1,30 @@
+{
+  "name": "marketing_promo_pt_v1",
+  "language": "pt_BR",
+  "category": "MARKETING",
+  "components": [
+    {
+      "type": "HEADER",
+      "format": "TEXT",
+      "text": "Oferta especial para você, {{1}}"
+    },
+    {
+      "type": "BODY",
+      "text": "Aproveite {{1}} de desconto em toda a loja até {{2}}. Use o cupom {{3}} no carrinho e garanta o seu."
+    },
+    {
+      "type": "FOOTER",
+      "text": "Para parar de receber, responda SAIR"
+    },
+    {
+      "type": "BUTTONS",
+      "buttons": [
+        {
+          "type": "URL",
+          "text": "Comprar agora",
+          "url": "https://exemplo.com/promo"
+        }
+      ]
+    }
+  ]
+}

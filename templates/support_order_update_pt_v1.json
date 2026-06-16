@@ -1,0 +1,34 @@
+{
+  "name": "support_order_update_pt_v1",
+  "language": "pt_BR",
+  "category": "UTILITY",
+  "components": [
+    {
+      "type": "HEADER",
+      "format": "TEXT",
+      "text": "Atualização do seu pedido {{1}}"
+    },
+    {
+      "type": "BODY",
+      "text": "Olá {{1}}, seu pedido {{2}} mudou de status para {{3}}. Acompanhe os detalhes pelo botão abaixo."
+    },
+    {
+      "type": "FOOTER",
+      "text": "Equipe de Suporte"
+    },
+    {
+      "type": "BUTTONS",
+      "buttons": [
+        {
+          "type": "URL",
+          "text": "Ver pedido",
+          "url": "https://exemplo.com/pedidos/{{1}}"
+        },
+        {
+          "type": "QUICK_REPLY",
+          "text": "Falar com atendente"
+        }
+      ]
+    }
+  ]
+}

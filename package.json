@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-templates-as-code",
+  "version": "1.0.0",
+  "description": "Exemplo minimo de template as code para WhatsApp: templates versionados em repositorio e sincronizados com a Graph API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "João Victor Souza",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "validate": "node src/validate.js",
+    "sync": "node src/sync.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  }
+}
